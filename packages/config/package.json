@@ -18,10 +18,10 @@
   },
   "dependencies": {
     "@vms/validation": "workspace:*",
-    "zod": "4.4.3"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@vitest/coverage-v8": "4.1.10",
-    "vitest": "4.1.10"
+    "vitest": "4.1.11"
   }
 }
